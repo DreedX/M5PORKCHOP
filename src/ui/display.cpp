@@ -226,7 +226,8 @@ void Display::showLoot(const char* ssid) {
 extern Porkchop porkchop;
 
 void Display::init() {
-    M5.Display.setRotation(1);
+    // Newer M5GFX: ADV panel is landscape at rotation 0; original Cardputer needs 1.
+    M5.Display.setRotation(M5.getBoard() == m5::board_t::board_M5CardputerADV ? 0 : 1);
     
     // CRITICAL: Set 8-bit mode for display AND sprites to avoid color conversion crashes
     // Must explicitly set sprite color depth - they don't inherit from display
