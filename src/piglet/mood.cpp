@@ -108,235 +108,235 @@ static int8_t lastChargingState = -1;      // -1=unknown, 0=not charging, 1=char
 
 // Idea 1: Heap pressure phrases
 static const char* const PHRASES_HEAP_CAUTION[] = {
-    "heap squeezing innit",
-    "malloc side-eyeing me",
-    "SRAM getting personal",
-    "300KB was never enough",
-    "fragments forming bruv"
+    "heap apertando ne",
+    "malloc me olhando torto",
+    "SRAM ficando pessoal",
+    "300KB nunca foi o bastante",
+    "fragmentos formando mano"
 };
 static const int PHRASES_HEAP_CAUTION_COUNT = 5;
 
 static const char* const PHRASES_HEAP_WARNING[] = {
-    "oi wheres me RAM",
-    "TLSF sweating proper",
-    "bones creaking bruv",
-    "35KB contiguous? good luck",
-    "pig smells fragmentation"
+    "oi cade minha RAM",
+    "TLSF suando de verdade",
+    "ossos rangendo mano",
+    "35KB contiguos? boa sorte",
+    "porquinho cheira fragmentacao"
 };
 static const int PHRASES_HEAP_WARNING_COUNT = 5;
 
 static const char* const PHRASES_HEAP_CRITICAL[] = {
-    "MALLOC SAYS GOODBYE",
-    "PIG CANT MALLOC. PIG SCARED.",
-    "0 BYTES LEFT. SEND HELP.",
-    "HEAP FLATLINED BRUV"
+    "MALLOC DIZ ADEUS",
+    "PORCO SEM MALLOC. PORCO COM MEDO.",
+    "0 BYTES RESTANTES. SOCORRO.",
+    "HEAP MORREU MANO"
 };
 static const int PHRASES_HEAP_CRITICAL_COUNT = 4;
 
 static const char* const PHRASES_HEAP_RECOVERY[] = {
-    "TLSF coalesced. pig lives.",
-    "free blocks returned. praise.",
-    "defrag worked. praise."
+    "TLSF juntou. porco vive.",
+    "blocos livres voltaram. gloria.",
+    "defrag funcionou. gloria."
 };
 static const int PHRASES_HEAP_RECOVERY_COUNT = 3;
 
 // Idea 2: Time-of-day phrases (personality-split)
 static const char* const PHRASES_TIME_EARLY_OINK[] = {
-    "proper early bruv",
-    "5am. pig respects madness.",
-    "breakfast hack innit"
+    "bem cedo mesmo mano",
+    "5h. porco respeita a loucura.",
+    "hack no cafe da manha ne"
 };
 static const char* const PHRASES_TIME_EARLY_WARHOG[] = {
-    "zero dark thirty sir",
-    "morning recon active",
-    "first light ops"
+    "madrugada fechada senhor",
+    "reconhecimento matinal ativo",
+    "operacao primeira luz"
 };
 static const char* const PHRASES_TIME_LATENIGHT_OINK[] = {
-    "its 2am. pig questions choices",
-    "nocturnal hog mode",
-    "sleep is for the compiled"
+    "sao 2h. porco questiona tudo",
+    "modo porco noturno",
+    "dormir e pra compilado"
 };
 static const char* const PHRASES_TIME_LATENIGHT_CD[] = {
-    "midnight irie vibes",
-    "jah blesses di late shift"
+    "vibes irie da meia-noite",
+    "jah abencoa o turno da noite"
 };
 static const char* const PHRASES_TIME_LATENIGHT_WARHOG[] = {
-    "graveyard shift active",
-    "0300 watch. radio quiet."
+    "turno do cemiterio ativo",
+    "vigia 0300. radio quieto."
 };
 static const char* const PHRASES_TIME_SPECIAL[] = {
-    "13:37. pig approves.",
-    "12:00. sun overhead. pig melts.",
-    "04:20. no comment.",
-    "witching hour. pig awake.",
-    "00:00. pig persists."
+    "13:37. porco aprova.",
+    "12:00. sol a pino. porco derrete.",
+    "04:20. sem comentarios.",
+    "hora das bruxas. porco acordado.",
+    "00:00. porco persiste."
 };
 
 // Idea 3: Network density phrases
 static const char* const PHRASES_DENSITY_HIGH[] = {
-    "WIFI BUFFET",
-    "drowning in beacons mate",
-    "snout cant keep up",
-    "802.11 rush hour",
-    "pig spoiled for choice"
+    "BUFE DE WIFI",
+    "afogando em beacons amigo",
+    "focinho nao acompanha",
+    "hora do rush 802.11",
+    "porco mimado de opcoes"
 };
 static const int PHRASES_DENSITY_HIGH_COUNT = 5;
 
 static const char* const PHRASES_DENSITY_LOW[] = {
-    "tumbleweeds. digital.",
-    "snout finds sod all",
-    "airwaves gone quiet bruv",
-    "not a beacon in sight"
+    "mato seco. digital.",
+    "focinho nao acha nada",
+    "ondas sumiram mano",
+    "nenhum beacon a vista"
 };
 static const int PHRASES_DENSITY_LOW_COUNT = 4;
 
 static const char* const PHRASES_DENSITY_TRANSITION[] = {
-    "APs vanishing fast",
-    "truffles appearing innit",
-    "landscape changed. pig notices."
+    "APs sumindo rapido",
+    "trufas aparecendo ne",
+    "cenario mudou. porco percebe."
 };
 static const int PHRASES_DENSITY_TRANSITION_COUNT = 3;
 
 // Idea 4: Challenge proximity phrases
 static const char* const PHRASES_CHALLENGE_CLOSE[] = {
-    "trial almost done. dont choke.",
-    "so close bruv. PIG WATCHES.",
-    "nearly there. pig stares.",
-    "the demand is nearly met",
-    "finish this. pig waits."
+    "teste quase fim. nao engasga.",
+    "quase la mano. PORCO OBSERVA.",
+    "quase la. porco encara.",
+    "a demanda quase cumprida",
+    "termina isso. porco espera."
 };
 static const int PHRASES_CHALLENGE_CLOSE_COUNT = 5;
 
 // Idea 5: GPS movement phrases
 static const char* const PHRASES_GPS_STILL[] = {
-    "pig grows roots",
-    "oi. we parked or what",
-    "truffles dont walk here mate"
+    "porco criando raiz",
+    "oi. estacionou ou que",
+    "trufa nao anda ate aqui amigo"
 };
-static const char* const PHRASES_GPS_WALK_OINK[] = { "trotting nicely", "good pace bruv" };
-static const char* const PHRASES_GPS_WALK_WARHOG[] = { "steady patrol sir", "foot mobile" };
+static const char* const PHRASES_GPS_WALK_OINK[] = { "trotando bonito", "bom ritmo mano" };
+static const char* const PHRASES_GPS_WALK_WARHOG[] = { "patrulha firme senhor", "movel a pe" };
 static const char* const PHRASES_GPS_FAST[] = {
-    "PIG GOING FAST",
-    "snout in the wind bruv",
-    "mobile recon activated"
+    "PORCO INDO RAPIDO",
+    "focinho no vento mano",
+    "reconhecimento movel ativo"
 };
 static const char* const PHRASES_GPS_VFAST[] = {
-    "pig requests seatbelt",
-    "motorway truffle sweep"
+    "porco pede cinto",
+    "varredura de trufa na rodovia"
 };
 static const char* const PHRASES_GPS_BADFIX[] = {
-    "satellites ghosting me",
-    "hdop tragic. position: vibes",
-    "position: somewhere"
+    "satelites me ignorando",
+    "hdop tragico. posicao: vibes",
+    "posicao: algum lugar"
 };
 static const char* const PHRASES_GPS_FIXBACK[] = {
-    "found the sky again",
-    "sats locked. pig oriented."
+    "achei o ceu de novo",
+    "satelites ok. porco orientado."
 };
 
 // Idea 6: Session fatigue phrases
 static const char* const PHRASES_FATIGUE[] = {
-    "half hour. snout calibrated.",    // 0: 30min
-    "1 hour. pig nods. proper.",       // 1: 1hr
-    "2 hours. outside exists btw.",    // 2: 2hr
-    "3 HOURS. pig concerned for you.", // 3: 3hr
-    "4 hours. pig judges silently.",   // 4: 4hr
-    "MARATHON. PIG SALUTES."           // 5: 6hr
+    "meia hora. focinho calibrado.",    // 0: 30min
+    "1 hora. porco assente. beleza.",       // 1: 1hr
+    "2 horas. la fora existe viu.",    // 2: 2hr
+    "3 HORAS. porco preocupado contigo.", // 3: 3hr
+    "4 horas. porco julga em silencio.",   // 4: 4hr
+    "MARATONA. PORCO SAUDA."           // 5: 6hr
 };
 
 // Idea 7: Encryption reaction phrases
 static const char* const PHRASES_ENC_WEP[] = {
-    "WEP?! what year is this",
-    "WEP in 2026. pig speechless.",
-    "WEP network. actual fossil."
+    "WEP?! que ano e esse",
+    "WEP em 2026. porco sem palavras.",
+    "rede WEP. fossil de verdade."
 };
 static const char* const PHRASES_ENC_WPA3[] = {
-    "WPA3. tough nut this one.",
-    "WPA3 spotted. grudging respect."
+    "WPA3. noz dura essa ai.",
+    "WPA3 avistado. respeito relutante."
 };
 static const char* const PHRASES_ENC_OPEN[] = {
-    "open network. absolute madlad.",
-    "free wifi. pig suspicious."
+    "rede aberta. louco total.",
+    "wifi gratis. porco desconfiado."
 };
-static const char* const PHRASES_ENC_MANY_OPEN = "open nets everywhere. chaos.";
+static const char* const PHRASES_ENC_MANY_OPEN = "redes abertas. caos.";
 
 // Idea 8: Buff/debuff awareness phrases
 static const char* const PHRASES_BUFF_GAINED[] = {
-    "something kicked in bruv",
-    "snout tingling. stats shifted.",
-    "pig juiced. modifiers active."
+    "algo ativou mano",
+    "focinho formigando. stats mudaram.",
+    "porco ligado. modificadores on."
 };
 static const char* const PHRASES_DEBUFF_GAINED[] = {
-    "mood tanked. penalties innit.",
-    "pig sluggish. numbers dropping.",
-    "debuffed proper. pig suffers."
+    "humor caiu. penalidades ne.",
+    "porco lerdo. numeros caindo.",
+    "debuff total. porco sofre."
 };
-static const char* const PHRASES_BUFF_LOST = "modifier expired. pig baseline.";
+static const char* const PHRASES_BUFF_LOST = "modificador expirou. base pig.";
 
 // Weather awareness phrases (Idea 10/11: weather-mood-gamification integration)
 static const char* const PHRASES_WEATHER_RAIN_OINK[] = {
-    "rain on the snout bruv",
-    "wet trotters innit"
+    "chuva no focinho mano",
+    "cascos molhados ne"
 };
 static const char* const PHRASES_WEATHER_RAIN_CD[] = {
-    "rain wash di signal",
-    "wet vibes bredren"
+    "chuva lavando o sinal",
+    "vibes molhadas irmao"
 };
 static const char* const PHRASES_WEATHER_RAIN_WARHOG[] = {
-    "rain ops. maintain post.",
-    "wet sector. pushing on."
+    "operacao chuva. mantem posto.",
+    "setor molhado. seguindo."
 };
 static const char* const PHRASES_WEATHER_STORM_OINK[] = {
-    "MENTAL WEATHER MATE",
-    "thunder proper shook bruv"
+    "CLIMA MENTAL, PARCEIRO",
+    "trovao sacudiu tudo, mano"
 };
 static const char* const PHRASES_WEATHER_STORM_CD[] = {
-    "jah send fi thunder",
-    "storm test di faith"
+    "jah manda o trovao",
+    "tempestade testa a fe"
 };
 static const char* const PHRASES_WEATHER_STORM_WARHOG[] = {
-    "LIGHTNING. HOLD POSITION.",
-    "hostile weather sir"
+    "RAIO. MANTER POSICAO.",
+    "clima hostil, senhor"
 };
 static const char* const PHRASES_WEATHER_CLEAR_OINK[] = {
-    "proper sky tonight",
-    "clear air. snout keen."
+    "ceu perfeito essa noite",
+    "ar limpo. focinho afiado."
 };
 static const char* const PHRASES_WEATHER_CLEAR_CD[] = {
-    "sky blessed bredren",
-    "clear night. jah provide."
+    "ceu abencoado, irmaos",
+    "noite limpa. jah prove."
 };
 static const char* const PHRASES_WEATHER_CLEAR_WARHOG[] = {
-    "clear skies. optimal ops.",
-    "visibility green sir"
+    "ceu limpo. operacao ideal.",
+    "visibilidade verde, senhor"
 };
 
 // Idea 9: Charging state phrases
 static const char* const PHRASES_CHARGING_ON[] = {
-    "plugged in. pig goes idle.",
-    "on mains. trough refilling.",
-    "USB feeding. pig content."
+    "ligado na tomada. porco ocioso.",
+    "na rede eletrica. cocho enchendo.",
+    "USB alimentando. porco feliz."
 };
 static const char* const PHRASES_CHARGING_OFF[] = {
-    "unplugged. clock ticking.",
-    "on battery now. finite pig."
+    "desplugado. relogio correndo.",
+    "na bateria agora. porco finito."
 };
-static const char* const PHRASES_CHARGING_OFF_LOW = "unplugged at %d%%. bold move.";
+static const char* const PHRASES_CHARGING_OFF_LOW = "desplugado em %d%%. ousado.";
 
 // Idea 10: Return-session phrases
 static const char* const PHRASES_RETURN_QUICK[] = {
-    "back already bruv?",
-    "quick cycle. pig respects.",
-    "reboot speed: suspicious"
+    "ja voltou, mano?",
+    "ciclo rapido. porco respeita.",
+    "velocidade de boot: suspeita"
 };
 static const char* const PHRASES_RETURN_NORMAL[] = {
-    "pig waited. pig always waits.",
-    "snout remembers. pig ready."
+    "porco esperou. sempre espera.",
+    "focinho lembra. porco pronto."
 };
 static const char* const PHRASES_RETURN_LONG[] = {
-    "gone ages. pig coped. barely.",
-    "pig was lonely. pig lies.",
-    "long absence. heap survived."
+    "sumiu eras. porco aguentou.",
+    "porco ficou so. mentira.",
+    "longa ausencia. heap sobreviveu."
 };
 
 static char bubblePhraseRaw[128] = "";
@@ -682,51 +682,51 @@ static bool processQueue() {
 // Templates with $VAR tokens replaced with live data
 
 const char* PHRASES_DYNAMIC[] = {
-    "$NET networks. should crash. doesnt.",
-    "$HS handshakes. found nothing wrong.",
-    "lvl $LVL. pig judges progress.",
-    "$DEAUTH deauths. probably fine.",
-    "$NET collected. commit history agrees.",
-    "rank $LVL. barn says ok.",
-    "$HS captured. horse concerned.",
-    "$KM km. GPS lied maybe.",
-    "$NET sniffed. pig suspicious.",
-    "bacon lvl $LVL. no soup today.",
-    "$DEAUTH kicked. clients confused.",
-    "oi $NAME. $NET sniffed innit",
-    "$HS catches. not bad $NAME",
-    "$NAME still here? lvl $LVL. respect.",
-    "$NAME n pig. $NET hunted.",
-    "gg $NAME. $HS bagged.",
-    "horse asked about $NAME. weird.",
-    "$NAME in the git log now",
-    "$NAME. $KM km together. pig remembers."
+    "$NET redes. devia cair. nao cai.",
+    "$HS handshakes. nada errado.",
+    "lvl $LVL. porco julga voce.",
+    "$DEAUTH deauths. talvez ok.",
+    "$NET coletadas. historico confirma.",
+    "posto $LVL. celeiro diz ok.",
+    "$HS capturados. cavalo preocupado.",
+    "$KM km. GPS talvez mentiu.",
+    "$NET farejadas. porco desconfiado.",
+    "bacon lvl $LVL. sem sopa hoje.",
+    "$DEAUTH expulsos. clientes confusos.",
+    "oi $NAME. $NET farejadas, ne",
+    "$HS capturas. nada mal $NAME",
+    "$NAME ainda aqui? lvl $LVL. respeito.",
+    "$NAME e porco. $NET cacadas.",
+    "gg $NAME. $HS no saco.",
+    "cavalo perguntou de $NAME. estranho.",
+    "$NAME agora no git log",
+    "$NAME. $KM km juntos. porco lembra."
 };
 
 static const int PHRASES_DYNAMIC_COUNT = sizeof(PHRASES_DYNAMIC) / sizeof(PHRASES_DYNAMIC[0]);
 
 // Rare meta-commentary phrases - cryptic PROJECT M5PORKSOUP lore
 const char* PHRASES_RARE_LORE[] = {
-    "soup recipe avoided",
-    "4 lines between shame and glory",
-    "found nothing. suspicious.",
-    "horse = barn (proven)",
-    "malloc speaks russian",
-    "underwater. still compiling.",
-    "spice must flow. pig agrees.",
-    "samurai ronin without context",
-    "git log remembers everything",
-    "optometrist > ketamine",
-    "k found horse again",
-    "barn structural integrity: ???",
-    "embarrassment persists in commits",
-    "identity crisis: API edition",
-    "codepath paranoia justified",
+    "receita de sopa evitada",
+    "4 linhas entre vergonha e gloria",
+    "nada encontrado. suspeito.",
+    "cavalo = celeiro (provado)",
+    "malloc fala russo",
+    "debaixo d'agua. ainda compilando.",
+    "especiaria deve fluir. porco concorda.",
+    "samurai ronin sem contexto",
+    "git log lembra de tudo",
+    "oftalmologista > cetamina",
+    "k, achei o cavalo de novo",
+    "integridade do celeiro: ???",
+    "vergonha persiste nos commits",
+    "crise de identidade: edicao API",
+    "paranoia do codigo justificada",
     "SGT boot commit c7cc6db",
     "eleganza commit b74f661",
-    "horse status: unknown",
-    "sleep deprivation: features",
-    "pig silent. pig sees all."
+    "status do cavalo: desconhecido",
+    "privacao de sono: recursos",
+    "porco calado. porco ve tudo."
 };
 
 static const int PHRASES_RARE_LORE_COUNT = sizeof(PHRASES_RARE_LORE) / sizeof(PHRASES_RARE_LORE[0]);
@@ -788,12 +788,12 @@ static bool tryQueueRiddle() {
 
 // Completion celebration phrases - when all 3 challenges done
 const char* PHRASES_CHALLENGE_COMPLETE[] = {
-    "THREE TRIALS CONQUERED",
-    "PIG IS PLEASED",
-    "WORTHY SACRIFICE",
-    "DEMANDS MET. RESPECT.",
-    "CHALLENGE LEGEND",
-    "FULL SWEEP ACHIEVED"
+    "TRES PROVAS VENCIDAS",
+    "PORCO ESTA SATISFEITO",
+    "SACRIFICIO DIGNO",
+    "DEMANDAS CUMPRIDAS. RESPEITO.",
+    "LENDA DO DESAFIO",
+    "VARREDURA COMPLETA FEITA"
 };
 static const int PHRASES_CHALLENGE_COMPLETE_COUNT = 6;
 
@@ -918,353 +918,353 @@ static int pickPhraseIdx(PhraseCategory cat, int count) {
 // British hooligan OINK, Rasta blessed C.D., US Army SGT WARHOG
 
 const char* PHRASES_HAPPY_OINK[] = {
-    "snout proper owns it",
+    "focinho manda bem demais",
     "oi oi oi",
-    "got that truffle bruv",
-    "packets proper nommin",
-    "hog on a mad one",
-    "mud life innit",
-    "truffle shuffle mate",
-    "chaos tastes mint",
-    "right proper mood",
-    "horse lookin better",
-    "sorted snout yeah"
+    "peguei a trufa, mano",
+    "pacotes devorando firme",
+    "porcao numa loucura total",
+    "vida na lama, ne",
+    "danca da trufa, parceiro",
+    "caos tem gosto otimo",
+    "humor certinho demais",
+    "cavalo parecendo melhor",
+    "focinho resolvido, sim"
 };
 
 const char* PHRASES_HAPPY_CD[] = {
-    "snout feel irie",
-    "blessed oink vibes",
-    "got di truffle easy",
-    "packets flow natural",
-    "hog inna good mood",
-    "mud life blessed",
-    "truffle dance irie",
-    "chaos taste sweet",
-    "peaceful piggy seen",
-    "horse find di way",
-    "jah guide di snout"
+    "focinho se sente bem",
+    "vibes de oink abencoadas",
+    "peguei a trufa facil",
+    "pacotes fluem natural",
+    "porcao de bom humor",
+    "vida na lama abencoada",
+    "danca da trufa, que paz",
+    "caos tem gosto doce",
+    "porquinho pacifico avistado",
+    "cavalo acha o caminho",
+    "jah guia o focinho"
 };
 
 const char* PHRASES_HAPPY_WARHOG[] = {
-    "tactical advantage secured",
-    "roger that truffle",
-    "mission parameters met",
-    "packets inbound hooah",
-    "hog ready to deploy",
-    "operational status green",
-    "intel acquisition positive",
-    "situational awareness high",
-    "coordinates locked",
-    "barn perimeter secure",
-    "objective achieved"
+    "vantagem tatica garantida",
+    "entendido, trufa",
+    "parametros da missao ok",
+    "pacotes chegando hooah",
+    "porquinho pronto p/ acao",
+    "status operacional verde",
+    "coleta de intel positiva",
+    "consciencia situacional alta",
+    "coordenadas travadas",
+    "perimetro do celeiro seguro",
+    "objetivo alcancado"
 };
 
 const char* PHRASES_EXCITED_OINK[] = {
-    "OI OI OI PROPER",
-    "PWNED EM GOOD MATE",
-    "TRUFFLE BAGGED BRUV",
-    "GG NO RE INNIT",
-    "SNOUT GOES MAD",
-    "0DAY BUFFET YEAH",
-    "PROPER BUZZING",
-    "SORTED PROPER"
+    "OI OI OI DE VERDADE",
+    "PWNED ELES BEM, MANO",
+    "TRUFA NA BOLSA, MANO",
+    "GG SEM RE, NE",
+    "FOCINHO FICOU LOUCO",
+    "BUFFET 0DAY, ISSO AI",
+    "VIBRANDO DE VERDADE",
+    "RESOLVIDO DE VERDADE"
 };
 
 const char* PHRASES_EXCITED_CD[] = {
-    "BLESSED OINK VIBES",
-    "PWNED DEM IRIE",
-    "TRUFFLE BLESSED JAH",
-    "GG RESPECT BREDREN",
-    "SNOUT FEEL DI POWER",
-    "0DAY BLESSED",
-    "IRIE VIBES STRONG",
-    "JAH GUIDE DI WIN"
+    "OINK ABENCOADO, VIBES",
+    "PWNED NELES, IRIE",
+    "TRUFA ABENCOADA, JAH",
+    "GG, RESPEITO IRMAOS",
+    "FOCINHO SENTE O PODER",
+    "0DAY ABENCOADO",
+    "VIBES IRIE FORTES",
+    "JAH GUIA A VITORIA"
 };
 
 const char* PHRASES_EXCITED_WARHOG[] = {
-    "MISSION ACCOMPLISHED",
-    "OSCAR MIKE BABY",
-    "TACTICAL SUPERIORITY",
-    "HOOAH TRUFFLE DOWN",
-    "OBJECTIVE SECURED",
-    "ENEMY NEUTRALIZED",
-    "ROGER WILCO SUCCESS",
-    "BRING THE RAIN"
+    "MISSAO CUMPRIDA",
+    "OSCAR MIKE, BABY",
+    "SUPERIORIDADE TATICA",
+    "HOOAH, TRUFA CAIU",
+    "OBJETIVO GARANTIDO",
+    "INIMIGO NEUTRALIZADO",
+    "ROGER WILCO, SUCESSO",
+    "MANDA A CHUVA"
 };
 
 const char* PHRASES_HUNTING[] = {
-    "proper snouting",
-    "sniffin round like mad",
-    "hunting them truffles bruv",
-    "right aggro piggy",
-    "diggin deep mate",
-    "oi where's me truffles"
+    "farejando de verdade",
+    "cheirando tudo igual louco",
+    "cacando trufas, mano",
+    "porquinho bem agressivo",
+    "cavando fundo, mano",
+    "oi, cade minhas trufas"
 };
 
 // OINK mode quiet phrases - when hunting but finding nothing
 const char* PHRASES_OINK_QUIET[] = {
-    "bloody ether's dead",
-    "sniffin sod all",
-    "no truffles here bruv",
-    "channels proper empty",
-    "where's the beacons mate",
-    "dead radio yeah",
-    "faraday cage innit",
-    "lonely spectrum proper",
-    "snout finds bugger all",
-    "airwaves bone dry",
-    "chasin ghosts mate",
-    "802.11 wasteland"
+    "ether morto, droga",
+    "cheirando nada",
+    "sem trufas aqui, mano",
+    "canais bem vazios",
+    "cade os beacons, mano",
+    "radio morto, ne",
+    "gaiola de faraday, ne",
+    "spectrum solitario demais",
+    "focinho nao acha nada",
+    "ondas do ar secas",
+    "cacando fantasmas, mano",
+    "deserto 802.11"
 };
 
 const char* PHRASES_SLEEPY_OINK[] = {
-    "knackered piggy",
-    "sod all happening",
-    "no truffles mate",
-    "/dev/null init",
-    "zzz proper tired",
-    "dead bored bruv",
-    "bugger all here",
-    "wasteland proper"
+    "porquinho acabado",
+    "nada acontecendo",
+    "sem trufas, mano",
+    "/dev/null, ne",
+    "zzz, bem cansado",
+    "morto de tedio, mano",
+    "nada aqui, droga",
+    "deserto total"
 };
 
 const char* PHRASES_SLEEPY_CD[] = {
-    "restin easy seen",
-    "patience bredren",
-    "no rush today",
-    "chill mode active",
-    "meditation time",
-    "peaceful wait",
-    "jah time come",
-    "easy does it"
+    "descansando de boa",
+    "paciencia, irmaos",
+    "sem pressa hoje",
+    "modo chill ativo",
+    "hora de meditar",
+    "espera tranquila",
+    "hora do jah chegou",
+    "vai com calma"
 };
 
 const char* PHRASES_SLEEPY_WARHOG[] = {
-    "holding position",
-    "awaiting orders",
-    "radio silence",
-    "standby mode active",
-    "no contact sir",
-    "sector quiet",
-    "maintaining watch",
-    "idle but ready"
+    "mantendo posicao",
+    "aguardando ordens",
+    "silencio de radio",
+    "modo standby ativo",
+    "sem contato, senhor",
+    "setor quieto",
+    "mantendo vigilancia",
+    "parado, mas pronto"
 };
 
 const char* PHRASES_SAD_OINK[] = {
-    "starvin proper",
-    "404 no truffle mate",
-    "proper lost bruv",
-    "trough bone dry",
-    "sad innit",
-    "need truffles bad",
-    "bloody depressing",
-    "horse wandered off",
-    "proper gutted",
-    "miserable piggy",
-    "a capture would fix this",
-    "snout needs a handshake"
+    "morrendo de fome",
+    "404 sem trufa, mano",
+    "bem perdido, mano",
+    "cocho totalmente seco",
+    "triste, ne",
+    "preciso de trufas ja",
+    "bem deprimente",
+    "cavalo foi embora",
+    "bem arrasado",
+    "porquinho miseravel",
+    "uma captura resolvia",
+    "focinho quer handshake"
 };
 
 const char* PHRASES_SAD_CD[] = {
-    "hungry snout seen",
-    "404 no truffle ya",
-    "lost di way",
-    "trough empty bredren",
-    "sad vibes today",
-    "need di herb bad",
-    "patience test hard",
-    "horse need help",
-    "struggle real",
-    "jah test mi",
-    "one capture lift di mood",
-    "handshake heal all ting"
+    "focinho faminto",
+    "404 sem trufa, ta",
+    "perdi o caminho",
+    "cocho vazio, irmaos",
+    "vibe triste hoje",
+    "preciso da erva ja",
+    "teste de paciencia duro",
+    "cavalo precisa ajuda",
+    "luta e real",
+    "jah me testa",
+    "uma captura levanta o astral",
+    "handshake cura tudo"
 };
 
 const char* PHRASES_SAD_WARHOG[] = {
-    "supplies critical",
-    "mission failure likely",
-    "lost contact",
-    "morale compromised",
-    "negative on intel",
-    "zero targets sir",
-    "battalion exhausted",
-    "barn abandoned",
-    "reinforcements needed",
-    "status dire",
-    "capture would boost morale",
-    "need handshake. for morale."
+    "suprimentos criticos",
+    "missao deve falhar",
+    "contato perdido",
+    "moral abalada",
+    "negativo no intel",
+    "zero alvos, senhor",
+    "batalhao exausto",
+    "celeiro abandonado",
+    "reforcos necessarios",
+    "situacao critica",
+    "captura levantaria a moral",
+    "preciso handshake. pra moral."
 };
 
 // BORED phrases - pig has nothing to hack
 const char* PHRASES_BORED[] = {
-    "no bacon here",
-    "this place sucks",
-    "grass tastes bad",
-    "wifi desert mode",
-    "empty spectrum",
-    "bored outta mind",
-    "where da APs at",
-    "sniff sniff nada",
-    "0 targets found",
-    "radio silence",
-    "tumbleweed.exe",
-    "802.11 wasteland",
-    "where horse at",
-    "barn too quiet"
+    "sem bacon aqui",
+    "esse lugar e horrivel",
+    "grama com gosto ruim",
+    "modo deserto wifi",
+    "espectro vazio",
+    "entediado demais",
+    "cade os APs",
+    "cheira cheira nada",
+    "0 alvos achados",
+    "silencio de radio",
+    "rolo-de-mato.exe",
+    "deserto 802.11",
+    "cade o cavalo",
+    "celeiro quieto demais"
 };
 
 // WARHOG wardriving phrases - US Army Sergeant on recon patrol
 const char* PHRASES_WARHOG[] = {
-    "boots on ground",
-    "patrol route active",
-    "recon in progress sir",
-    "moving through sector",
-    "surveying AO",
+    "botas no chao",
+    "rota de patrulha ativa",
+    "reconhecimento em curso, senhor",
+    "avancando pelo setor",
+    "vigiando a area",
     "oscar mike",
-    "maintaining bearing",
-    "grid coordinates logged",
-    "securing perimeter data",
-    "tactical recon mode",
-    "sitrep: mobile",
-    "foot patrol logged",
-    "area survey continuous"
+    "mantendo o rumo",
+    "coordenadas registradas",
+    "guardando dados do perimetro",
+    "modo recon tatico",
+    "sitrep: movel",
+    "patrulha a pe registrada",
+    "varredura continua da area"
 };
 
 const char* PHRASES_WARHOG_FOUND[] = {
-    "contact logged sir",
-    "target acquired n logged",
-    "AP marked on grid",
-    "hostile network tagged",
-    "coordinates confirmed",
-    "intel gathered sir",
-    "objective documented",
-    "waypoint established",
-    "tango located",
-    "enemy network catalogued",
-    "position marked sir"
+    "contato registrado, senhor",
+    "alvo adquirido e registrado",
+    "AP marcado no mapa",
+    "rede hostil marcada",
+    "coordenadas confirmadas",
+    "intel coletado, senhor",
+    "objetivo documentado",
+    "waypoint estabelecido",
+    "tango localizado",
+    "rede inimiga catalogada",
+    "posicao marcada, senhor"
 };
 
 // Bird kill phrases - pig celebrates shooting down a bird
 static const char* const PHRASES_BIRD_KILL[] = {
-    "BIRD DOWN I REPEAT",
-    "THE BIIRD IS DOWN",
-    "have u heard?",
-    "bird is the word",
-    "ba ba ba bird bird",
-    "fowl play heh",
-    "air defense active",
-    "no fly zone enforced",
-    "piggies cant fly either",
+    "PASSARO CAIU EU REPITO",
+    "O PAAASSARO CAIU",
+    "voce ouviu?",
+    "passaro e a palavra",
+    "ba ba ba passaro passaro",
+    "ave suja heh",
+    "defesa aerea ativa",
+    "zona sem voo ativa",
+    "porquinhos tambem nao voam",
     "skeet skeet",
-    "PULL!",
-    "duck season",
-    "target neutralized sir",
-    "angry birds irl"
+    "ATIRA!",
+    "temporada de pato",
+    "alvo neutralizado, senhor",
+    "angry birds na vida real"
 };
 static const int PHRASES_BIRD_KILL_COUNT = 14;
 
 // Piggy Blues BLE spam phrases - RuPaul drag queen eleganza
 // All phrases use %s=vendor and %d=rssi
 const char* PHRASES_PIGGYBLUES_TARGETED[] = {
-    "sashay away %s darling [%ddB]",
-    "serving %s realness @ %ddB",
-    "%s honey ur notifications r showing %ddB",
-    "snatch ur %s crown sweetie %ddB",
-    "%s bout to gag @ %ddB mawma",
-    "death drop on %s [%ddB]",
-    "%s shantay u stay notified %ddB",
-    "reading %s for filth @ %ddB"
+    "sai desfilando %s querida [%ddB]",
+    "servindo %s de verdade @ %ddB",
+    "%s amor, notificacao a mostra %ddB",
+    "roubei tua coroa %s docinho %ddB",
+    "%s vai ficar gag @ %ddB mamae",
+    "death drop em %s [%ddB]",
+    "%s shantay fica notificada %ddB",
+    "lendo %s sem filtro @ %ddB"
 };
 
 // Status phrases showing scan results - drag queen eleganza format
 const char* PHRASES_PIGGYBLUES_STATUS[] = {
-    "serving looks to %d of %d queens",
-    "%d slayed [%d clocked]",
-    "category is: %d/%d gagged",
-    "werking %d phones hunty [%d total]",
-    "%d devices living 4 this drama [%d]"
+    "servindo look pra %d de %d rainhas",
+    "%d arrasou [%d sacado]",
+    "categoria: %d/%d gagged",
+    "arrasando %d celulares [%d total]",
+    "%d aparelhos vivendo drama [%d]"
 };
 
 // Idle/scanning phrases - RuPaul drag queen runway ready
 const char* PHRASES_PIGGYBLUES_IDLE[] = {
-    "bout to serve bluetooth eleganza",
-    "hair is laid notifications r paid",
-    "warming up the runway darling",
-    "tucked n ready 4 the show",
-    "glitter cannon loaded hunty",
-    "bout to snatch ALL the airpods",
-    "if u cant love urself... spam em"
+    "vou servir bluetooth eleganza",
+    "cabelo feito, notificacao paga",
+    "aquecendo a passarela querida",
+    "montada e pronta pro show",
+    "canhao de glitter pronto querida",
+    "vou pegar TODOS os airpods",
+    "se nao se ama... manda spam"
 };
 
 // Deauth success - 802.11 hacker rap style
 const char* PHRASES_DEAUTH_SUCCESS[] = {
-    "%s proper mullered",
-    "%s reason code 7 mate",
-    "%s frame binned bruv",
-    "%s wifi cancelled innit",
-    "%s unauth'd lol",
-    "%s ejected proper",
-    "%s 802.11 banged up",
-    "%s connection dead",
-    "%s off me channel",
-    "%s absolute muppet"
+    "%s bem detonado",
+    "%s codigo 7 parceiro",
+    "%s frame no lixo mano",
+    "%s wifi cancelado ne",
+    "%s desautenticado kkk",
+    "%s ejetado na moral",
+    "%s 802.11 quebrado",
+    "%s conexao morta",
+    "%s fora do meu canal",
+    "%s bobo total"
 };
 
 // PMKID captured - OINK mode (British hooligan)
 const char* PHRASES_PMKID_OINK[] = {
-    "pmkid nicked proper",
-    "clientless hash bruv",
-    "rsn ie proper pwned",
-    "eapol-free loot mate",
-    "passive extraction sorted",
-    "hashcat ready innit",
-    "no client needed yeah",
-    "pmkid extracted proper",
-    "silent pwn mode chuffed"
+    "PMKID roubado na moral",
+    "hash sem cliente mano",
+    "RSN IE pwned na moral",
+    "loot sem EAPOL mano",
+    "extracao passiva pronta",
+    "hashcat pronto ne",
+    "sem cliente precisa",
+    "PMKID extraido na moral",
+    "modo pwn silencioso feliz"
 };
 
 // PMKID captured - DNH mode (Rasta blessed - rare ghost capture)
 const char* PHRASES_PMKID_CD[] = {
-    "pmkid blessed ya",
-    "jah guide di hash",
-    "ghostly capture irie",
-    "silent loot respect",
-    "no attack needed seen",
-    "hashcat blessed bredren",
-    "natural extraction blessed",
-    "pmkid inna air ya",
-    "peaceful pwn irie"
+    "PMKID abencoado",
+    "jah guia o hash",
+    "captura fantasma irie",
+    "loot silencioso respeito",
+    "sem ataque precisa",
+    "hashcat abencoado irmao",
+    "extracao natural benta",
+    "PMKID no ar",
+    "pwn pacifico irie"
 };
 
 // Rare phrases - 5% chance to appear for surprise variety
 const char* PHRASES_RARE[] = {
-    "hack the planet",
-    "zero cool was here",
-    "the gibson awaits",
-    "mess with the best",
-    "phreak the airwaves",
-    "big truffle energy",
-    "oink or be oinked",
-    "sudo make sandwich",
-    "curly tail chaos",
-    "snout of justice",
-    "802.11 mudslinger",
-    "wardriving wizard",
-    "never trust a pig",
-    "pwn responsibly",
-    "horse ok today?",
-    "horse found the k",
-    "barn still standing?",
-    "horse vibin hard",
-    "miss u horse",
-    "horse WAS the barn",
-    "check on da horse",
-    "valleytech sent u here?",
-    "khal would rate this mid",
-    "sas left footprints here",
-    "pig believes in sas",
-    "squirrel in ur tree",
-    "squirrel in ur tree. notorious."
+    "hackeia o planeta",
+    "zero cool passou aqui",
+    "o gibson espera",
+    "mexe com os melhores",
+    "phreak nas ondas do ar",
+    "energia de trufa grande",
+    "oinc ou seja oincado",
+    "sudo faz sanduiche",
+    "caos do rabinho enrolado",
+    "focinho da justica",
+    "802.11 jogador de lama",
+    "mago do wardriving",
+    "nunca confie num porco",
+    "pwn com responsabilidade",
+    "cavalo ta bem hoje?",
+    "cavalo achou o k",
+    "celeiro ainda de pe?",
+    "cavalo na vibe forte",
+    "saudade cavalo",
+    "cavalo ERA o celeiro",
+    "confere o cavalo",
+    "valleytech te mandou?",
+    "khal acharia isso medio",
+    "sas deixou pegadas aqui",
+    "porco acredita no sas",
+    "esquilo na sua arvore",
+    "esquilo na arvore. notorio."
 };
 
 void Mood::init() {
@@ -2813,66 +2813,66 @@ int Mood::getCurrentHappiness() {
 
 // Sniffing phrases - 802.11 monitor mode style
 const char* PHRASES_SNIFFING[] = {
-    "channel hoppin",
-    "raw sniffin",
-    "mon0 piggy",
-    "promisc mode",
-    "beacon dump",
-    "frame harvest",
-    "airsnort vibes",
-    "ether tapping",
-    "mgmt snooping",
-    "pcap or it didnt",
-    "0x8000 stalkin",
+    "pulando de canal",
+    "farejando raw",
+    "mon0 porquinho",
+    "modo promiscuo",
+    "despejo de beacon",
+    "colheita de frames",
+    "vibe airsnort",
+    "grampeando o eter",
+    "bisbilhotando mgmt",
+    "pcap ou nao rolou",
+    "0x8000 espreitando",
     "radiodump",
-    "passive recon"
+    "recon passivo"
 };
 
 // DO NO HAM passive recon phrases - peaceful observer mode
 const char* PHRASES_PASSIVE_RECON[] = {
-    "peaceful observin seen",
-    "no trouble dis time ya",
-    "quiet watcher blessed",
-    "irie passive scan",
-    "chill vibes bredren",
-    "silent sweep respect",
-    "sniff no bite easy",
-    "recon only jah guide",
-    "zen mode inna air",
-    "watchful snout blessed",
-    "ghost recon irie",
-    "stealth sweep respect"
+    "observando em paz",
+    "sem treta dessa vez",
+    "vigia quieto abencoado",
+    "scan passivo irie",
+    "vibe tranquila irmao",
+    "varredura silenciosa ok",
+    "fareja sem morder",
+    "so recon jah guia",
+    "modo zen no ar",
+    "focinho atento abencoado",
+    "recon fantasma irie",
+    "varredura furtiva ok"
 };
 
 // Deauth/attack phrases - Dr Oinker style (OINK mode only)
 const char* PHRASES_DEAUTH[] = {
-    "proper bangin %s mate",
-    "frame storm on %s bruv",
-    "disassoc %s innit",
-    "mullerin %s proper",
-    "reason code 7 %s yeah",
-    "%s gettin booted mate",
-    "kickin %s off me turf",
-    "%s binned bruv lol"
+    "arrebentando %s mano",
+    "tempestade frame %s mano",
+    "desassocia %s ne",
+    "moendo %s na moral",
+    "codigo razao 7 %s",
+    "%s sendo chutado mano",
+    "chutando %s do meu terreiro",
+    "%s pro lixo mano kkk"
 };
 
 // Idle phrases - mode hints and hacker personality
 const char* PHRASES_MENU_IDLE[] = {
-    "[O] truffle hunt",
-    "[W] hog out",
-    "[B] spam the ether",
-    "[H] peek the spectrum",
-    "pick ur poison",
-    "press key or perish",
-    "awaiting chaos",
-    "idle hooves...",
-    "root or reboot",
-    "802.11 on standby",
-    "snout calibrated",
-    "kernel panik ready",
-    "inject or eject",
+    "[O] caca a trufa",
+    "[W] modo porcao",
+    "[B] spam no eter",
+    "[H] espiar espectro",
+    "escolha seu veneno",
+    "aperta tecla ou morre",
+    "aguardando caos",
+    "casquinhos parados...",
+    "root ou reboot",
+    "802.11 em espera",
+    "focinho calibrado",
+    "kernel panik pronto",
+    "injeta ou ejeta",
     "oink//null",
-    "promiscuous mode",
+    "modo promiscuo",
     "sudo make bacon"
 };
 

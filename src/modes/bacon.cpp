@@ -37,21 +37,21 @@ static const uint32_t BACON_SCAN_TIMEOUT_MS = 8000;
 static const uint8_t BACON_STATUS_CYCLE[] = {0, 0, 1, 0, 2};
 
 static const char* BACON_PHRASES_GENERAL[] = {
-    "FATHER ONLINE. HOLD STEADY.",
-    "WEYLAND NODE. SIGNAL CLEAN.",
-    "PARENT SIGNAL. KEEP WATCH.",
-    "LONG GONE POPS. STILL HERE.",
-    "COLD CORE. WARM CARRIER.",
-    "AUTOMATON CALM. KEEP TX.",
-    "KOSHER OK. NO FLESH.",
-    "HALAL OK. JUST SIGNAL.",
-    "NO WORRY. BYTE PIG."
+    "PAI ONLINE. FIRME.",
+    "NODO WEYLAND. SINAL LIMPO.",
+    "SINAL DO PAI. VIGIA.",
+    "PAI SUMIDO. AINDA AQUI.",
+    "NUCLEO FRIO. PORTADOR QUENTE.",
+    "AUTOMATO CALMO. MANTER TX.",
+    "KOSHER OK. SEM CARNE.",
+    "HALAL OK. SO SINAL.",
+    "NAO SE PREOCUPE. PORCO BYTE."
 };
 
 static const char* BACON_PHRASES_KEYS[] = {
-    "KEYS 1 2 3. TIER SHIFT.",
-    "1 2 3 SET TIER.",
-    "TIER KEYS 1 2 3."
+    "TECLAS 1 2 3. MUDA NIVEL.",
+    "1 2 3 DEFINE NIVEL.",
+    "TECLAS NIVEL 1 2 3."
 };
 
 void BaconMode::init() {

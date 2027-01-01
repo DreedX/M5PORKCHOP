@@ -329,16 +329,16 @@ static const uint8_t ACHIEVEMENT_COUNT = sizeof(ACHIEVEMENT_NAMES) / sizeof(ACHI
 
 // Level up phrases
 static const char* LEVELUP_PHRASES[] = {
-    "snout grew stronger",
-    "new truffle unlocked",
-    "skill issue? not anymore",
-    "gg ez level up",
-    "evolution complete",
-    "power level rising",
-    "oink intensifies",
-    "XP printer go brrr",
-    "grinding them levels",
-    "swine on the rise"
+    "focinho mais forte",
+    "nova trufa desbloqueada",
+    "skill issue? nao mais",
+    "gg ez subiu nivel",
+    "evolucao completa",
+    "nivel de poder subindo",
+    "oink intensifica",
+    "impressora XP brrr",
+    "farmando niveis",
+    "porco em ascensao"
 };
 static const uint8_t LEVELUP_PHRASE_COUNT = sizeof(LEVELUP_PHRASES) / sizeof(LEVELUP_PHRASES[0]);
 

@@ -365,88 +365,88 @@ inline uint8_t selectDataChannel(uint16_t sessionId) {
 
 // Papa's HELLO lines (indexed by dialogue_id)
 static const char* const PAPA_HELLO[DIALOGUE_TRACK_COUNT] = {
-    "ABOUT TIME YOU SHOWED UP",
-    "WHERES MY PMKID MONEY",
-    "BACK FROM /DEV/OUTSIDE I SEE"
+    "ATE QUE ENFIM APARECEU",
+    "CADE MEU DINHEIRO PMKID",
+    "VOLTOU DO /DEV/FORA, NE"
 };
 
 // Son's HELLO lines (indexed by dialogue_id)
 static const char* const SON_HELLO[DIALOGUE_TRACK_COUNT] = {
-    "PAPA ITS YOUR FAVORITE MISTAKE",
-    "SURPRISE IM NOT IN JAIL",
-    "MISSED YOUR LAST 40 CALLS"
+    "PAPAI, SEU ERRO FAVORITO",
+    "SURPRESA, NAO TO PRESO",
+    "PERDI SUAS 40 LIGACOES"
 };
 
 // Son's GOODBYE lines (indexed by dialogue_id)
 static const char* const SON_GOODBYE[DIALOGUE_TRACK_COUNT] = {
-    "SAME ESP TIME SAME ESP CHANNEL",
-    "SIGTERM OLD MAN",
-    "/DEV/NULL YOUR CALLS"
+    "MESMO ESP, MESMO CANAL",
+    "SIGTERM, VELHO",
+    "/DEV/NULL SUAS LIGACOES"
 };
 
 // Papa's ROAST lines for 0 captures (indexed by dialogue_id)
 static const char* const PAPA_ROAST[DIALOGUE_TRACK_COUNT] = {
-    "ZERO PMKIDS? NOT MY SON",
-    "YOUR TCPDUMP IS EMPTY",
-    "SHOULD HAVE COMPILED YOU OUT"
+    "ZERO PMKIDS? NAO E MEU FILHO",
+    "SEU TCPDUMP TA VAZIO",
+    "DEVIA TER TE COMPILADO FORA"
 };
 
 // Son's ROAST REACTION lines (indexed by dialogue_id)
 static const char* const SON_ROAST_REACTION[DIALOGUE_TRACK_COUNT] = {
-    "SEGFAULT IN MY FEELINGS",
-    "CORE DUMPED MY SELF ESTEEM",
-    "MANS GOT NO CHILL OR HEAP"
+    "SEGFAULT NOS SENTIMENTOS",
+    "CORE DUMP NA AUTOESTIMA",
+    "CARA SEM CALMA NEM HEAP"
 };
 
 // ==[ PAPA GOODBYE TIERS (sent in packet, tier-based) ]==
 
 // Tier 0: empty (0 captures)
 static const char* const PAPA_GOODBYE_T0[] = {
-    "EMPTY HANDED AGAIN",
-    "UPTIME WASTED ON YOU",
-    "INHERITANCE.TXT UNCHANGED"
+    "DE MAOS VAZIAS DE NOVO",
+    "UPTIME GASTO COM VOCE",
+    "HERANCA.TXT INALTERADA"
 };
 static constexpr size_t PAPA_GOODBYE_T0_COUNT = 3;
 
 // Tier 1: low (1-3 captures)
 static const char* const PAPA_GOODBYE_T1[] = {
-    "BETTER THAN NOTHING I GUESS",
-    "BARELY WORTH THE BANDWIDTH",
-    "AT LEAST YOU TRIED"
+    "MELHOR QUE NADA, ACHO",
+    "MAL VALE A LARGURA DE BANDA",
+    "PELO MENOS TENTOU"
 };
 static constexpr size_t PAPA_GOODBYE_T1_COUNT = 3;
 
 // Tier 2: medium (4-7 captures)
 static const char* const PAPA_GOODBYE_T2[] = {
-    "NOT BAD KID",
-    "ACCEPTABLE PAYLOAD",
-    "MAYBE YOU AINT WORTHLESS"
+    "NADA MAL, GAROTO",
+    "PAYLOAD ACEITAVEL",
+    "TALVEZ NAO SEJA INUTIL"
 };
 static constexpr size_t PAPA_GOODBYE_T2_COUNT = 3;
 
 // Tier 3: high (8-10 captures)
 static const char* const PAPA_GOODBYE_T3[] = {
-    "NOW THATS WHAT IM TALKING ABOUT",
-    "ADDED TO INHERITANCE.TXT",
-    "SON OF A PIG INDEED"
+    "AGORA SIM, ISSO AI",
+    "ADICIONADO A HERANCA.TXT",
+    "FILHO DE PORCO MESMO"
 };
 static constexpr size_t PAPA_GOODBYE_T3_COUNT = 3;
 
 // Tier 4: legendary (10+ captures)
 static const char* const PAPA_GOODBYE_T4[] = {
-    "LEGENDARY HAUL. ALMOST PROUD.",
-    "BEST SON EVER. TODAY.",
-    "HASHCAT GONNA EAT GOOD"
+    "SAQUE LENDARIO. QUASE ORGULHO.",
+    "MELHOR FILHO. HOJE.",
+    "HASHCAT VAI COMER BEM"
 };
 static constexpr size_t PAPA_GOODBYE_T4_COUNT = 3;
 
 // ==[ SYNC HINTS (shown during transfer) ]==
 static const char* const SYNC_HINTS[] = {
-    "youve died before",
-    "praise the bandwidth",
-    "git gud at waiting",
-    "try tongue but hole",
-    "visions of latency"
+    "voce ja morreu antes",
+    "louve a largura de banda",
+    "git gud esperando",
+    "tente lingua, mas buraco",
+    "visoes de latencia"
 };
 static constexpr size_t SYNC_HINTS_COUNT = 5;
 
@@ -454,55 +454,55 @@ static constexpr size_t SYNC_HINTS_COUNT = 5;
 
 // Tier 0: empty (0 captures)
 static const char* const PHONE_ROAST_T0[] = {
-    "RETURN -ENODATA",
-    "PERMISSION DENIED",
-    "404 SKILL NOT FOUND",
-    "/DEV/NULL DELIVERY"
+    "RETORNO -ENODATA",
+    "PERMISSAO NEGADA",
+    "404 SKILL NAO ACHADA",
+    "ENTREGA /DEV/NULL"
 };
 static constexpr size_t PHONE_ROAST_T0_COUNT = 4;
 
 // Tier 1: pathetic (1-2 captures)
 static const char* const PHONE_ROAST_T1[] = {
-    "THATS IT?",
-    "SCRIPT KIDDIE TIER",
-    "WEAK SIGNAL ENERGY",
-    "RETRY LIMIT REACHED"
+    "SO ISSO?",
+    "NIVEL SCRIPT KIDDIE",
+    "ENERGIA DE SINAL FRACO",
+    "LIMITE DE RETRY ATINGIDO"
 };
 static constexpr size_t PHONE_ROAST_T1_COUNT = 4;
 
 // Tier 2: meh (3-5 captures)
 static const char* const PHONE_ROAST_T2[] = {
-    "COULD BE WORSE",
-    "COMPILE WARNING TIER",
-    "NOT AN ERROR NOT A SUCCESS",
-    "PARTIAL SUCCESS"
+    "PODIA SER PIOR",
+    "NIVEL AVISO DE COMPILACAO",
+    "NEM ERRO NEM SUCESSO",
+    "SUCESSO PARCIAL"
 };
 static constexpr size_t PHONE_ROAST_T2_COUNT = 4;
 
 // Tier 3: decent (6-10 captures)
 static const char* const PHONE_ROAST_T3[] = {
-    "RETURN 0",
-    "ACCEPTABLE",
-    "BUFFER ADEQUATE",
-    "ABOVE BASELINE"
+    "RETORNO 0",
+    "ACEITAVEL",
+    "BUFFER ADEQUADO",
+    "ACIMA DA BASE"
 };
 static constexpr size_t PHONE_ROAST_T3_COUNT = 4;
 
 // Tier 4: respectable (11-25 captures)
 static const char* const PHONE_ROAST_T4[] = {
-    "NICE HASHCAT FOOD",
-    "PAPA MIGHT MALLOC YOU",
-    "HEAP OVERFLOW OF PRIDE",
-    "SOLID EXIT CODE"
+    "BOA COMIDA PRO HASHCAT",
+    "PAPAI TALVEZ TE DE MALLOC",
+    "OVERFLOW DE HEAP DE ORGULHO",
+    "EXIT CODE SOLIDO"
 };
 static constexpr size_t PHONE_ROAST_T4_COUNT = 4;
 
 // Tier 5: legend (26+ captures)
 static const char* const PHONE_ROAST_T5[] = {
-    "ABSOLUTE UNIT OF A PIG",
-    "WARDRIVING TRANSCENDENCE",
-    "PWNED THE AIRWAVES",
-    "PAPA FEARS YOU NOW"
+    "UNIDADE ABSOLUTA DE PORCO",
+    "TRANSCENDENCIA WARDRIVING",
+    "PWNED NAS ONDAS DO AR",
+    "PAPAI TE TEME AGORA"
 };
 static constexpr size_t PHONE_ROAST_T5_COUNT = 4;
 
