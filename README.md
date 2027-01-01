@@ -1,5 +1,13 @@
 # ![M5PORKCHOP](.github/cover.svg)
 
+> **Fork brasileiro 0.1.9-PT por Lucas (DreedX)**
+>
+> Este e o mesmo Porkchop original, criado por **0ct0sec** ([repositorio original](https://github.com/0ct0sec/M5PORKCHOP)). Todos os creditos do firmware, do porquinho e do RPG sao do criador original.
+>
+> A unica modificacao de conteudo deste fork sao as **falas do porquinho traduzidas para portugues brasileiro** (sem acento, para caber na tela). Sou brasileiro e, como e um RPG, queria entender melhor as falinhas dele para entender como ele esta funcionando. Menus e nomes de modos continuam originais.
+>
+> Alem da traducao, este fork corrige o build quebrado em `tracks_menu.cpp` e o landscape no Cardputer ADV com M5GFX novo. Detalhes em [TRADUCAO-FALAS-PT.md](TRADUCAO-FALAS-PT.md).
+
 <div align="center">
 
 **A Wi-Fi packet sniffer with an RPG inside, for M5Stack Cardputer and Cardputer ADV.**
