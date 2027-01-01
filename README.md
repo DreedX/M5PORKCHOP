@@ -72,7 +72,9 @@ Now it's raining inside a computer with a perfectly good roof.
 
 </details>
 
-## The zine
+<details>
+<summary><strong>The zine</strong> (clique para expandir)</summary>
+
 
 ```text
 +==============================================================+
@@ -629,7 +631,11 @@ Now it's raining inside a computer with a perfectly good roof.
 
 ```
 
-## The piglet
+
+</details>
+<details>
+<summary><strong>The piglet</strong> (clique para expandir)</summary>
+
 
 ```text
 --[ 3 - THE PIGLET (mood, avatar, weather)
@@ -751,7 +757,11 @@ Now it's raining inside a computer with a perfectly good roof.
 
 ```
 
-## The forbidden cheese economy
+
+</details>
+<details>
+<summary><strong>The forbidden cheese economy</strong> (clique para expandir)</summary>
+
 
 ```text
 --[ 4 - THE FORBIDDEN CHEESE ECONOMY
@@ -1392,7 +1402,11 @@ Now it's raining inside a computer with a perfectly good roof.
 
 ```
 
-## Legal
+
+</details>
+<details>
+<summary><strong>Legal</strong> (clique para expandir)</summary>
+
 
 ```text
 --[ 11 - LEGAL
@@ -1529,7 +1543,11 @@ Now it's raining inside a computer with a perfectly good roof.
 
 ```
 
-## Greetz
+
+</details>
+<details>
+<summary><strong>Greetz</strong> (clique para expandir)</summary>
+
 
 ```text
 --[ 13 - GREETZ
@@ -1605,3 +1623,5 @@ Now it's raining inside a computer with a perfectly good roof.
 
 ==[EOF]==
 ```
+
+</details>
