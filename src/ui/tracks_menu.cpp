@@ -852,14 +852,9 @@ void TracksMenu::processSyncState() {
                     syncSkipped = result.skipped;
                     syncStatsFetched = true;
                     if (result.error[0]) strncpy(syncError, result.error, sizeof(syncError) - 1);
+                    syncState = (syncError[0] && syncUploaded == 0 && syncFailed == 0 && syncSkipped == 0)
+                        ? WigleSyncState::ERROR : WigleSyncState::COMPLETE;
                 } else {
-                    WigleSyncResult result = WiGLE::syncFiles(onSyncProgress);
-                    syncUploaded = result.uploaded;
-                    syncFailed = result.failed;
-                    syncSkipped = result.skipped;
-                    syncStatsFetched = result.statsFetched;
-                    if (result.error[0]) strncpy(syncError, result.error, sizeof(syncError) - 1);
-
                 // Lend the idle main-canvas buffer to mbedTLS as its allocation
                 // arena for the blocking sync. The ~16KB TLS IN record buffer comes
                 // from this static buffer instead of the heap, so the handshake fits
@@ -879,6 +874,7 @@ void TracksMenu::processSyncState() {
                 }
                 syncState = (syncError[0] && syncUploaded == 0 && syncFailed == 0 && syncSkipped == 0)
                     ? WigleSyncState::ERROR : WigleSyncState::COMPLETE;
+                }
             }
             break;
             
